@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE STORE | Modern E-Commerce</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-banner">
+        Free Express Shipping on Orders Over $50 • 30-Day Easy Returns
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LUXE<span>STORE</span></a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" title="Wishlist">♡</button>
+                <button class="icon-btn cart-btn" title="Cart">
+                    🛒 <span class="badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">NEW SEASON ARRIVALS</span>
+            <h1>Elevate Your Everyday Style & Tech</h1>
+            <p>Curated essentials crafted for modern living. Discover premium fashion, electronics, and accessories.</p>
+            <a href="#shop" class="hero-cta">Explore Collection ↓</a>
+        </div>
+    </section>
+
+    <!-- Main Shop Section -->
+    <main id="shop" class="shop-section">
+        
+        <!-- Filter & Search Control Bar -->
+        <div class="controls-wrapper">
+            <div class="controls-bar">
+                <!-- Search Input (Matches your JS .input) -->
+                <div class="control-group search-group">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search the item..." class="input">
+                </div>
+
+                <div class="filter-actions">
+                    <!-- Category Filter (Matches your JS #categoryFilter) -->
+                    <div class="control-group">
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="jewelery">Jewelery</option>
+                            <option value="men's clothing">Men's Clothing</option>
+                            <option value="women's clothing">Women's Clothing</option>
+                        </select>
+                    </div>
+
+                    <!-- Price Sort (Matches your JS #sort) -->
+                    <div class="control-group">
+                        <select id="sort">
+                            <option value="">Sort By Price</option>
+                            <option value="low">Price: Low to High</option>
+                            <option value="high">Price: High to Low</option>
+                        </select>
+                    </div>
+
+                    <!-- Reset / Back Button (Matches your .btn) -->
+                    <button class="btn">Back</button>
+                </div>
+            </div>
+
+            <!-- Item Not Found Message (Matches your JS .no-item) -->
+            <p class="no-item"></p>
+        </div>
+
+        <!-- Product Grid Container (Matches your JS .container & .Loading) -->
+        <div class="container">
+            <p class="Loading"></p> 
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">LUXE<span>STORE</span></a>
+                <p>Your one-stop destination for premium lifestyle products, electronics, and contemporary fashion.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop All</a></li>
+                    <li><a href="#collections">Featured</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Track Your Order</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Updated</h4>
+                <p>Subscribe for exclusive deals and early access.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="button">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXESTORE. All rights reserved.</p>
+        </div>
+    </footer>
+
+  
+    <script src="script.js"></script>
+  
+    <script src="ui.js"></script>
+</body>
+</html>
